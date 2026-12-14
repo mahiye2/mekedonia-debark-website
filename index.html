@@ -2,156 +2,168 @@
 <!DOCTYPE html>
 <html lang="am">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>መቄዶንያ - ደባርቅ</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>መቄዶንያ - ደባርቅ</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    body {
+      font-family: Arial, sans-serif;
+      background: white;
+      color: #333;
+      line-height: 1.8;
+    }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f5f9f6;
-    color: #26352d;
-    line-height: 1.8;
-}
+    header {
+      background: #f5c400;
+      padding: 20px;
+      text-align: center;
+    }
 
-header {
-    background: #087747;
-    color: white;
-    padding: 20px;
-    text-align: center;
-}
+    header h1 {
+      color: white;
+      font-size: 30px;
+    }
 
-nav {
-    background: #064d32;
-    padding: 15px;
-    text-align: center;
-}
+    nav {
+      background: white;
+      padding: 15px;
+      text-align: center;
+    }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-    font-weight: bold;
-}
+    nav a {
+      color: #9a7800;
+      text-decoration: none;
+      margin: 12px;
+      font-weight: bold;
+    }
 
-.hero {
-    background: linear-gradient(90deg, #064d32dd, #087747aa),
-    url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1400');
-    background-size: cover;
-    background-position: center;
-    color: white;
-    text-align: center;
-    padding: 110px 20px;
-}
+    .hero {
+      background: #fff3b0;
+      text-align: center;
+      padding: 85px 20px;
+    }
 
-.hero h2 {
-    font-size: 38px;
-    margin-bottom: 15px;
-}
+    .hero h2 {
+      color: #9a7800;
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
 
-.hero p {
-    font-size: 20px;
-    max-width: 650px;
-    margin: auto;
-}
+    .hero p {
+      font-size: 19px;
+    }
 
-.btn {
-    display: inline-block;
-    margin-top: 25px;
-    background: #f4c542;
-    color: #173d2c;
-    padding: 12px 25px;
-    border-radius: 7px;
-    text-decoration: none;
-    font-weight: bold;
-}
+    .section {
+      padding: 45px 20px;
+      text-align: center;
+    }
 
-section {
-    max-width: 1000px;
-    margin: 35px auto;
-    padding: 30px;
-    background: white;
-    border-radius: 12px;
-}
+    .section h2 {
+      color: #c49a00;
+      margin-bottom: 20px;
+    }
 
-section h2 {
-    color: #087747;
-    margin-bottom: 15px;
-}
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
 
-footer {
-    background: #064d32;
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
+    .card {
+      background: #fff9df;
+      padding: 25px;
+      width: 260px;
+      border: 2px solid #f5c400;
+      border-radius: 12px;
+    }
 
-@media(max-width: 600px) {
-    .hero h2 { font-size: 27px; }
-    nav a { display: inline-block; }
-}
-</style>
+    footer {
+      background: #f5c400;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media(max-width: 600px) {
+      nav a {
+        display: inline-block;
+        margin: 5px;
+      }
+
+      .hero h2 {
+        font-size: 25px;
+      }
+    }
+  </style>
 </head>
-
 <body>
 
-<header>
+  <header>
     <h1>መቄዶንያ - ደባርቅ</h1>
-    <p>በጎነት • ፍቅር • እንክብካቤ</p>
-</header>
+    <p>የሰብአዊነት እና የመረዳዳት መልእክት</p>
+  </header>
 
-<nav>
+  <nav>
     <a href="#home">መነሻ</a>
     <a href="#about">ስለ እኛ</a>
     <a href="#services">አገልግሎቶች</a>
-    <a href="#help">እርዳታ አድርግ</a>
+    <a href="#help">እርዳታ</a>
     <a href="#contact">አግኙን</a>
-</nav>
+  </nav>
 
-<div class="hero" id="home">
+  <section class="hero" id="home">
     <h2>ሰው ለመርዳት ሰው መሆን በቂ ነው!</h2>
+    <p>በፍቅር፣ በርህራሄ እና በሰብአዊነት እንረዳዳ።</p>
+  </section>
+
+  <section class="section" id="about">
+    <h2>ስለ መቄዶንያ</h2>
     <p>
-        ለአረጋውያንና እርዳታ ለሚያስፈልጋቸው
-        ወገኖቻችን በፍቅር እንቁም።
+      መቄዶንያ አረጋውያንን፣ አካል ጉዳተኞችን
+      እና የእርዳታ ፍላጎት ያላቸውን ሰዎች
+      በሰብአዊነት ለመደገፍ የሚያተኩር ድርጅት ነው።
     </p>
-    <a href="#help" class="btn">እርዳታ አድርግ</a>
-</div>
+  </section>
 
-<section id="about">
-    <h2>ስለ እኛ</h2>
-    <p>
-        ይህ ድረ-ገጽ ስለ መቄዶንያ የደባርቅ ቅርንጫፍ
-        መረጃ ለማቅረብ የተዘጋጀ የተማሪ ፕሮጀክት ነው።
-    </p>
-</section>
+  <section class="section" id="services">
+    <h2>የእርዳታ ዘርፎች</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>የአረጋውያን ድጋፍ</h3>
+        <p>አረጋውያንን በፍቅርና በክብር መደገፍ።</p>
+      </div>
+      <div class="card">
+        <h3>የአካል ጉዳተኞች ድጋፍ</h3>
+        <p>የአካል ጉዳተኞችን ፍላጎት መደገፍ።</p>
+      </div>
+      <div class="card">
+        <h3>የተኝተው የሚታገዙ ሰዎች</h3>
+        <p>እንክብካቤና ድጋፍ ማድረግ።</p>
+      </div>
+    </div>
+  </section>
 
-<section id="services">
-    <h2>የእርዳታ አገልግሎቶች</h2>
-    <p>• የአረጋውያን እንክብካቤ</p>
-    <p>• የምግብና የልብስ ድጋፍ</p>
-    <p>• የበጎ ፈቃድ ተሳትፎ</p>
-</section>
+  <section class="section" id="help">
+    <h2>እርዳታ ማድረግ ይፈልጋሉ?</h2>
+    <p>በጎ ፈቃድ፣ በጊዜ እና በሌሎች የድጋፍ መንገዶች ሰዎችን መርዳት ይቻላል።</p>
+  </section>
 
-<section id="help">
-    <h2>እንዴት መርዳት ይቻላል?</h2>
-    <p>በገንዘብ፣ በልብስ፣ በምግብ ወይም በበጎ ፈቃድ ተሳትፎ መርዳት ይቻላል።</p>
-</section>
-
-<section id="contact">
+  <section class="section" id="contact">
     <h2>አግኙን</h2>
-    <p>ደባርቅ፣ ኢትዮጵያ</p>
-    <p>የእውነተኛው የቅርንጫፍ ስልክና አድራሻ ሲረጋገጥ ይጨመራል።</p>
-</section>
+    <p>የደባርቅ ቅርንጫፍ የእውቂያ መረጃ ሲረጋገጥ እዚህ ይጨመራል።</p>
+  </section>
 
-<footer>
-    <p>© 2026 መቄዶንያ - ደባርቅ | Student Project</p>
-</footer>
+  <footer>
+    <p>© 2026 መቄዶንያ - ደባርቅ</p>
+    <p>ሰው ለመርዳት ሰው መሆን በቂ ነው!</p>
+  </footer>
 
 </body>
 </html>
