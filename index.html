@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="am">
 <head>
@@ -9,171 +8,165 @@
 <style>
 :root {
   --gold:#D6AE45;
-  --dark:#98721D;
+  --gold-dark:#98721D;
   --cream:#FFFDF5;
   --white:#FFFFFF;
-  --text:#38352D;
+  --burgundy:#800020;
+  --text:#40331D;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:var(--text);line-height:1.8}
-header{background:white;padding:15px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #0002}
-.logo{font-size:27px;color:var(--dark);font-weight:bold}
-nav{display:flex;gap:18px;flex-wrap:wrap}
-nav a{color:var(--text);text-decoration:none;font-weight:bold}
-nav a:hover{color:var(--dark)}
-.hero{min-height:530px;background:linear-gradient(90deg,#21180dcc,#21180d55),url('https://www.mekedonia.org/assets/legacy-images/home/gallery_home.jpg') center/cover;display:flex;align-items:center;padding:70px 9%;color:white}
-.hero div{max-width:700px}
-.hero h1{font-size:clamp(34px,5vw,55px);margin-bottom:18px}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:"Noto Sans Ethiopic",Arial,sans-serif;background:var(--cream);color:var(--text);line-height:1.8}
+header{background:white;box-shadow:0 3px 15px #00000012;position:sticky;top:0;z-index:100}
+.nav{max-width:1200px;margin:auto;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:23px;font-weight:bold;color:var(--gold-dark)}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--text);font-weight:600;transition:.3s}
+nav a:hover{color:var(--burgundy)}
+.btn{display:inline-block;background:var(--gold);color:#382800;padding:12px 25px;border-radius:30px;text-decoration:none;font-weight:bold;border:2px solid var(--gold);transition:.3s;cursor:pointer}
+.btn:hover,.btn:focus{background:var(--burgundy);border-color:var(--burgundy);color:white;transform:translateY(-2px)}
+.hero{min-height:590px;display:flex;align-items:center;padding:70px 7%;background:linear-gradient(90deg,#fffdf5f5 5%,#fffdf5d9 48%,#fffdf533),url('https://www.mekedonia.org/assets/legacy-images/home/gallery_home.jpg') center/cover}
+.hero-content{max-width:680px}
+.hero h1{font-size:clamp(32px,5vw,55px);color:var(--gold-dark);line-height:1.4;margin-bottom:18px}
 .hero p{font-size:19px;margin-bottom:25px}
-.btn{display:inline-block;background:var(--gold);color:#2b210d;padding:12px 25px;border-radius:5px;text-decoration:none;font-weight:bold}
-section{padding:70px 8%}
-.heading{text-align:center;margin-bottom:35px}
-.heading h2{font-size:32px;color:var(--dark)}
-.heading p{color:#777}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;background:var(--cream)}
-.about img{width:100%;height:350px;object-fit:cover;border-radius:12px}
-.about h2{font-size:30px;color:var(--dark);margin-bottom:15px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 4px 18px #0001}
-.card img{width:100%;height:230px;object-fit:cover;display:block}
-.card div{padding:18px}
-.card h3{color:var(--dark);margin-bottom:8px}
-.gallery{background:var(--cream)}
-.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.photo{background:white;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px #0001}
-.photo img{width:100%;height:240px;object-fit:cover;display:block}
-.photo p{padding:12px;font-weight:bold;color:var(--dark)}
-.founder{display:grid;grid-template-columns:1fr 2fr;gap:35px;align-items:center}
-.founder .symbol{background:var(--gold);border-radius:12px;padding:55px;text-align:center;font-size:65px;color:white}
-.founder h2{color:var(--dark);margin-bottom:12px}
-.help{text-align:center;background:#FFF5D9}
-.help h2{font-size:32px;color:var(--dark);margin-bottom:15px}
-footer{background:#FFF9E8;border-top:4px solid var(--gold);text-align:center;padding:30px}
-footer h3{color:var(--dark)}
-footer a{color:var(--dark)}
+section{padding:75px 7%}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:34px;color:var(--gold-dark)}
+.section-title p{color:#786747}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about img{width:100%;height:360px;object-fit:cover;border-radius:18px;box-shadow:0 8px 25px #0002}
+.about h2{font-size:32px;color:var(--gold-dark);margin-bottom:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px}
+.card{background:white;border-radius:17px;overflow:hidden;box-shadow:0 5px 20px #00000010;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 10px 25px #0002}
+.card img{width:100%;height:220px;object-fit:cover}
+.card-content{padding:22px}
+.card h3{color:var(--gold-dark);margin-bottom:8px}
+.gallery{background:#fff}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.gallery-grid img{width:100%;height:260px;object-fit:cover;border-radius:15px;border:3px solid #f0dfb4;transition:.3s}
+.gallery-grid img:hover{transform:scale(1.025);border-color:var(--gold)}
+.founder{background:var(--cream)}
+.founder-box{max-width:950px;margin:auto;display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:center;background:white;padding:30px;border-radius:20px;box-shadow:0 8px 30px #00000012}
+.founder-box img{width:100%;height:390px;object-fit:cover;border-radius:15px;border:5px solid var(--gold)}
+.founder-box h2{color:var(--gold-dark);font-size:30px}
+.quote{font-size:22px;color:var(--gold-dark);font-weight:bold;margin:15px 0}
+.contact{text-align:center;background:#fff8e5}
+.contact p{margin:12px auto 22px;max-width:650px}
+footer{background:#382b17;color:white;text-align:center;padding:30px 6%}
+footer p{margin:7px}
+footer a{color:#f1d78c}
 @media(max-width:750px){
- header{justify-content:center}
- nav{justify-content:center}
- .about,.founder{grid-template-columns:1fr}
- .cards,.photos{grid-template-columns:1fr}
- section{padding:50px 6%}
- .hero{min-height:450px}
+ .nav{flex-direction:column}
+ nav{justify-content:center;gap:12px}
+ .hero{min-height:500px;padding:55px 6%}
+ .about,.founder-box{grid-template-columns:1fr}
+ .founder-box{padding:20px}
+ .founder-box img{height:350px;max-width:300px;margin:auto}
+ section{padding:55px 6%}
 }
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">መቄዶንያ</div>
-<nav>
-<a href="#home">መነሻ</a>
-<a href="#about">ስለ እኛ</a>
-<a href="#services">አገልግሎቶች</a>
-<a href="#gallery">ፎቶዎች</a>
-<a href="#founder">መሥራች</a>
-<a href="#contact">አግኙን</a>
-</nav>
+<div class="nav">
+ <div class="logo">መቄዶንያ - ደባርቅ</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#founder">Founder</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</div>
 </header>
 
 <main>
-<div class="hero" id="home">
-<div>
-<h1>ሰው ለመርዳት ሰው መሆን በቂ ነው!</h1>
-<p>ለአረጋውያን፣ ለአካል ጉዳተኞችና ለእርዳታ ለሚፈልጉ ወገኖቻችን የፍቅርና የርህራሄ እጅ እንዘርጋ።</p>
-<a class="btn" href="#about">ስለ እኛ ይወቁ</a>
-</div>
-</div>
+<section class="hero" id="home">
+ <div class="hero-content">
+  <h1>መቄዶንያ - ደባርቅ</h1>
+  <p class="quote">ሰው ለመርዳት ሰው መሆን በቂ ነው!</p>
+  <p>ርህራሄ፣ ፍቅርና ሰብአዊነት የሚያገናኙን እሴቶቻችን ናቸው። ለሁሉም ሰው ክብርና እንክብካቤ።</p>
+  <a class="btn" href="#about">ስለ እኛ ይወቁ</a>
+  <a class="btn" href="#contact">ያግኙን</a>
+ </div>
+</section>
 
-<section class="about" id="about">
-<img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_event.jpg" alt="የመቄዶንያ የእንክብካቤ ሥራ">
-<div>
-<h2>ስለ መቄዶንያ</h2>
-<p>መቄዶንያ ሰብአዊነትን፣ ፍቅርንና መረዳዳትን የሚያበረታታ የሰብአዊ ድጋፍ ድርጅት ነው።</p>
-<p>አረጋውያንን፣ አካል ጉዳተኞችንና በእንክብካቤ የሚፈልጉ ወገኖችን በክብር መደገፍ የሰብአዊነት መሠረት ነው።</p>
-<a class="btn" href="https://www.mekedonia.org/" target="_blank">Official Website</a>
-</div>
+<section id="about">
+ <div class="about">
+  <img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_event.jpg" alt="የመቄዶንያ ሰብአዊ እንቅስቃሴ">
+  <div>
+   <h2>ስለ መቄዶንያ</h2>
+   <p>መቄዶንያ ሰዎችን በፍቅር፣ በክብርና በሰብአዊነት የማገዝ ተልዕኮ ያለው የበጎ አድራጎት ማህበር ነው።</p>
+   <p>ይህ ድረ-ገጽ ስለ መቄዶንያ የሚያስተዋውቅ የተማሪ ፕሮጀክት ነው።</p>
+  </div>
+ </div>
 </section>
 
 <section id="services">
-<div class="heading">
-<h2>የድጋፍ አገልግሎቶች</h2>
-<p>ሰውን በፍቅርና በክብር እንደግፍ።</p>
-</div>
-<div class="cards">
-<div class="card">
-<img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_olds.jpg" alt="አረጋውያን">
-<div><h3>የአረጋውያን እንክብካቤ</h3><p>አረጋውያን በፍቅርና በክብር እንዲኖሩ ድጋፍ ማድረግ።</p></div>
-</div>
-<div class="card">
-<img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_home.jpg" alt="የዊልቸር ተጠቃሚዎች">
-<div><h3>ለአካል ጉዳተኞች</h3><p>አካል ጉዳተኞች ክብርና እንክብካቤ እንዲያገኙ መደገፍ።</p></div>
-</div>
-<div class="card">
-<img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_food.jpg" alt="የተኝተው የሚኖሩ ሰዎች እንክብካቤ">
-<div><h3>የተኝተው የሚኖሩ ወገኖች</h3><p>በዕለት ተዕለት እንክብካቤና ድጋፍ መርዳት።</p></div>
-</div>
-</div>
+ <div class="section-title">
+  <h2>የድጋፍ አገልግሎቶች</h2>
+  <p>ሰውን በሰውነት ማገዝ</p>
+ </div>
+ <div class="cards">
+  <div class="card">
+   <img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_olds.jpg" alt="አረጋውያን">
+   <div class="card-content"><h3>የአረጋውያን እንክብካቤ</h3><p>ለአረጋውያን ክብር፣ ፍቅርና ድጋፍ መስጠት።</p></div>
+  </div>
+  <div class="card">
+   <img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_home.jpg" alt="የመቄዶንያ የእንክብካቤ ማዕከል">
+   <div class="card-content"><h3>የመኖሪያ ድጋፍ</h3><p>ደህንነትና ሰብአዊ ክብካቤ ለሚያስፈልጋቸው ሰዎች።</p></div>
+  </div>
+  <div class="card">
+   <img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_food.jpg" alt="የምግብ ድጋፍ">
+   <div class="card-content"><h3>የምግብ ድጋፍ</h3><p>የዕለት ምግብና መሠረታዊ ፍላጎቶችን መደገፍ።</p></div>
+  </div>
+ </div>
 </section>
 
 <section class="gallery" id="gallery">
-<div class="heading">
-<h2>የመቄዶንያ የፎቶ ጋለሪ</h2>
-<p>የመቄዶንያ ኦፊሴላዊ ጋለሪ ምስሎች</p>
-</div>
-<div class="photos">
-<div class="photo">
-<img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_olds.jpg" alt="አረጋውያን">
-<p>የአረጋውያን ማኅበረሰብ</p>
-</div>
-<div class="photo">
-<img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_home.jpg" alt="ዊልቸር የሚጠቀሙ ነዋሪዎች">
-<p>የእንክብካቤ አገልግሎት</p>
-</div>
-<div class="photo">
-<img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_food.jpg" alt="የታመመ ሰው እንክብካቤ">
-<p>ለተኝተው የሚኖሩ ድጋፍ</p>
-</div>
-<div class="photo">
-<img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_event.jpg" alt="የእንክብካቤ ዝግጅት">
-<p>የማኅበረሰብ ድጋፍ</p>
-</div>
-<div class="photo">
-<img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_harar_men.jpg" alt="የአረጋውያን ስብሰባ">
-<p>የአረጋውያን ማኅበረሰብ</p>
-</div>
-<div class="photo">
-<img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_harar_women.jpg" alt="የማኅበረሰብ ስብሰባ">
-<p>የማኅበረሰብ ተሳትፎ</p>
-</div>
-</div>
-<p style="text-align:center;margin-top:25px">
-<a class="btn" href="https://www.mekedonia.org/gallery" target="_blank">ተጨማሪ ፎቶዎችን ይመልከቱ</a>
-</p>
+ <div class="section-title">
+  <h2>የፎቶ ማዕከል</h2>
+  <p>የተስፋ፣ የፍቅርና የሰብአዊነት ትዕይንቶች</p>
+ </div>
+ <div class="gallery-grid">
+  <img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_olds.jpg" alt="የአረጋውያን እንክብካቤ">
+  <img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_food.jpg" alt="የምግብ ድጋፍ">
+  <img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_event.jpg" alt="የማህበረሰብ ዝግጅት">
+  <img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_harar_men.jpg" alt="የሰብአዊ ድጋፍ">
+  <img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_harar_women.jpg" alt="የሴቶች ድጋፍ">
+  <img src="https://www.mekedonia.org/assets/legacy-images/home/gallery_childs.jpg" alt="ልጆች">
+ </div>
 </section>
 
 <section class="founder" id="founder">
-<div class="symbol">♡</div>
-<div>
-<h2>መሥራች - ዶ/ር ቢኒያም በለጠ</h2>
-<p>ስለ መሥራቹና ስለ አመራሩ የበለጠ መረጃ በመቄዶንያ ኦፊሴላዊ ድረ-ገጽ ማየት ይቻላል።</p>
-<a class="btn" href="https://www.mekedonia.org/" target="_blank">ተጨማሪ ይወቁ</a>
-</div>
+ <div class="section-title"><h2>መሥራች</h2><p>የሰብአዊነት ተልዕኮ</p></div>
+ <div class="founder-box">
+  <img src="https://www.mekedonia.org/assets/legacy-images/home/Biniam_Belete_hd.jpg" alt="ዶክተር ቢኒያም በለጠ - የመቄዶንያ መሥራች">
+  <div>
+   <h2>ዶክተር ቢኒያም በለጠ</h2>
+   <h3>የመቄዶንያ መሥራች</h3>
+   <p class="quote">“ሰው ለመርዳት ሰው መሆን በቂ ነው!”</p>
+   <p>ለሰው ልጆች የሚደረግ እርዳታ በርህራሄና በሰብአዊነት መጀመር እንዳለበት የሚያሳይ መልእክት።</p>
+   <a class="btn" href="https://www.mekedonia.org/about" target="_blank" rel="noopener">ይፋዊ ድረ-ገጽ ይመልከቱ</a>
+  </div>
+ </div>
 </section>
 
-<section class="help" id="contact">
-<h2>እርዳታዎ ተስፋ ይሆናል!</h2>
-<p>በፍቅርና በመረዳዳት የተሻለ ማኅበረሰብ እንገንባ።</p>
-<a class="btn" href="https://www.mekedonia.org/" target="_blank">መቄዶንያን ይጎብኙ</a>
+<section class="contact" id="contact">
+ <div class="section-title"><h2>ያግኙን</h2></div>
+ <p>ስለ መቄዶንያ ተጨማሪ መረጃ ለማግኘት ይፋዊውን ድረ-ገጽ ይጎብኙ።</p>
+ <a class="btn" href="https://www.mekedonia.org/" target="_blank" rel="noopener">Official Mekedonia Website</a>
 </section>
 </main>
 
 <footer>
-<h3>መቄዶንያ - ደባርቅ</h3>
-<p>ሰው ለመርዳት ሰው መሆን በቂ ነው!</p>
-<p><a href="https://www.mekedonia.org/">Official Mekedonia Website</a></p>
-<p>© 2026 Student Website Project</p>
-<p>ይህ የተማሪ ፕሮጀክት ነው፤ ይፋዊ የደባርቅ ቅርንጫፍ ድረ-ገጽ አይደለም።</p>
+ <p><strong>መቄዶንያ - ደባርቅ</strong></p>
+ <p>ሰው ለመርዳት ሰው መሆን በቂ ነው!</p>
+ <p>ይህ የተማሪ ፕሮጀክት ነው፤ ይፋዊ የደባርቅ ቅርንጫፍ ድረ-ገጽ አይደለም።</p>
+ <p>© 2026 Mekedonia - Debark Student Project</p>
 </footer>
+
 </body>
 </html>
