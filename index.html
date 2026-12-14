@@ -5,366 +5,141 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>መቄዶንያ | ደባርቅ</title>
-
+<title>መቄዶንያ - ደባርቅ</title>
 <style>
 :root {
-  --gold: #D6AE45;
-  --gold-dark: #98721D;
-  --cream: #FFFDF5;
-  --white: #FFFFFF;
-  --text: #38352D;
+  --gold:#D6AE45;
+  --dark:#98721D;
+  --cream:#FFFDF5;
+  --text:#38352D;
 }
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  color: var(--text);
-  background: var(--white);
-  line-height: 1.8;
-}
-
-header {
-  background: var(--white);
-  padding: 17px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  box-shadow: 0 2px 12px #00000012;
-}
-
-.logo {
-  color: var(--gold-dark);
-  font-size: 25px;
-  font-weight: bold;
-}
-
-nav a {
-  text-decoration: none;
-  color: var(--text);
-  margin: 0 10px;
-  font-weight: bold;
-}
-
-nav a:hover {
-  color: var(--gold-dark);
-}
-
-.hero {
-  background: var(--cream);
-  padding: 85px 7%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 35px;
-  flex-wrap: wrap;
-}
-
-.hero-content {
-  flex: 1;
-  min-width: 280px;
-}
-
-.hero h1 {
-  color: var(--gold-dark);
-  font-size: 42px;
-  line-height: 1.5;
-  margin-bottom: 15px;
-}
-
-.hero p {
-  font-size: 18px;
-  margin-bottom: 25px;
-}
-
-.hero img {
-  width: 330px;
-  max-width: 100%;
-  border-radius: 18px;
-  box-shadow: 0 8px 25px #00000020;
-}
-
-.btn {
-  display: inline-block;
-  background: var(--gold);
-  color: white;
-  padding: 12px 25px;
-  border-radius: 7px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.btn:hover {
-  background: var(--gold-dark);
-}
-
-section {
-  padding: 65px 7%;
-}
-
-.section-title {
-  color: var(--gold-dark);
-  text-align: center;
-  font-size: 30px;
-  margin-bottom: 30px;
-}
-
-.about {
-  text-align: center;
-  background: white;
-}
-
-.about p {
-  max-width: 850px;
-  margin: auto;
-  font-size: 17px;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 24px;
-}
-
-.card {
-  background: var(--cream);
-  border: 1px solid #E9D9A8;
-  border-radius: 14px;
-  overflow: hidden;
-  padding-bottom: 22px;
-  text-align: center;
-}
-
-.card img {
-  width: 100%;
-  height: 210px;
-  object-fit: cover;
-}
-
-.card h3 {
-  color: var(--gold-dark);
-  padding: 12px;
-}
-
-.card p {
-  padding: 0 17px;
-}
-
-.founder {
-  background: var(--cream);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 40px;
-  flex-wrap: wrap;
-}
-
-.founder img {
-  width: 250px;
-  max-width: 100%;
-  border-radius: 15px;
-}
-
-.founder-info {
-  max-width: 550px;
-}
-
-.founder h2 {
-  color: var(--gold-dark);
-  margin-bottom: 12px;
-}
-
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 18px;
-}
-
-.gallery img {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-  border-radius: 12px;
-}
-
-.support {
-  background: var(--cream);
-  text-align: center;
-}
-
-.support p {
-  max-width: 700px;
-  margin: 0 auto 22px;
-}
-
-.contact {
-  text-align: center;
-}
-
-footer {
-  background: var(--gold);
-  color: white;
-  text-align: center;
-  padding: 28px 15px;
-}
-
-@media(max-width: 700px) {
-  header {
-    justify-content: center;
-    gap: 15px;
-  }
-
-  nav {
-    text-align: center;
-  }
-
-  nav a {
-    display: inline-block;
-    margin: 5px;
-    font-size: 14px;
-  }
-
-  .hero {
-    text-align: center;
-  }
-
-  .hero h1 {
-    font-size: 30px;
-  }
-
-  .hero img {
-    margin: auto;
-  }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans Ethiopic",Arial,sans-serif;color:var(--text);background:white;line-height:1.8}
+header{background:white;padding:14px 7%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;box-shadow:0 2px 12px #00000012;position:sticky;top:0;z-index:10}
+.logo{font-size:25px;font-weight:bold;color:var(--dark)}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:#38352D;text-decoration:none;font-weight:bold}
+nav a:hover{color:var(--dark)}
+.hero{min-height:570px;background:linear-gradient(90deg,#17130dcc,#17130d30),url('https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=1600') center/cover;display:flex;align-items:center;padding:70px 9%;color:white}
+.hero-content{max-width:650px}
+.hero h1{font-size:45px;line-height:1.5;margin-bottom:15px}
+.hero p{font-size:20px;margin-bottom:25px}
+.btn{display:inline-block;background:var(--gold);color:#241c09;padding:12px 27px;border-radius:5px;text-decoration:none;font-weight:bold}
+section{padding:75px 8%}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{font-size:32px;color:var(--dark)}
+.section-title p{color:#777}
+.about{background:var(--cream);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px}
+.about img{width:100%;height:350px;object-fit:cover;border-radius:12px}
+.about h2{font-size:30px;color:var(--dark);margin-bottom:15px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 5px 20px #00000012}
+.card img{width:100%;height:230px;object-fit:cover}
+.card div{padding:20px}
+.card h3{color:var(--dark);margin-bottom:8px}
+.founder{background:var(--cream);display:grid;grid-template-columns:300px 1fr;gap:35px;align-items:center}
+.founder img{width:100%;border-radius:12px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.gallery img{width:100%;height:250px;object-fit:cover;border-radius:10px}
+.help{background:#3b3020;color:white;text-align:center}
+.help h2{color:var(--gold);font-size:32px;margin-bottom:15px}
+footer{background:#211b12;color:white;text-align:center;padding:30px}
+footer a{color:var(--gold)}
+@media(max-width:750px){
+ header{justify-content:center}
+ nav{justify-content:center;gap:12px}
+ .hero h1{font-size:32px}
+ .about,.founder{grid-template-columns:1fr}
+ .cards,.gallery{grid-template-columns:1fr}
+ section{padding:50px 6%}
 }
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">መቄዶንያ</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#support">Support</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<div class="logo">መቄዶንያ</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#founder">Founder</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 
-<section class="hero" id="home">
-  <div class="hero-content">
-    <h1>ሰው ለመርዳት ሰው መሆን በቂ ነው!</h1>
-    <p>
-      በፍቅር፣ በክብርና በሰብአዊነት
-      የተሞላ ዓለም አብረን እንገንባ።
-    </p>
-    <a href="#about" class="btn">ስለ እኛ ይወቁ</a>
-  </div>
-
-  <img
-    src="https://www.mekedonia.org/assets/legacy-images/home/Biniam_Belete_hd.jpg"
-    alt="የመቄዶንያ መስራች ዶክተር ቢኒያም በለጠ">
-</section>
+<div class="hero" id="home">
+<div class="hero-content">
+<h1>ሰው ለመርዳት ሰው መሆን በቂ ነው!</h1>
+<p>ለአረጋውያን፣ ለአካል ጉዳተኞችና ለእርዳታ ለሚፈልጉ ወገኖቻችን የፍቅርና የተስፋ እጅ እንዘርጋ።</p>
+<a class="btn" href="#about">ስለ እኛ ይወቁ</a>
+</div>
+</div>
 
 <section class="about" id="about">
-  <h2 class="section-title">ስለ መቄዶንያ</h2>
-  <p>
-    መቄዶንያ ሰብአዊነትን፣ ርህራሄንና
-    የሰውን ክብር መሠረት አድርጎ
-    አረጋውያንን፣ በአልጋ ላይ የሚኖሩ
-    ሰዎችን እና አካል ጉዳተኞችን
-    ለመደገፍ የሚሰራ ሰብአዊ ድርጅት ነው።
-  </p>
+<img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=900" alt="Community support">
+<div>
+<h2>ስለ መቄዶንያ</h2>
+<p>መቄዶንያ በሰብአዊነት፣ በፍቅርና በመረዳዳት መርህ ላይ የተመሠረተ የሰው ለሰው እርዳታ ሥራን የሚያበረታታ ድርጅት ነው።</p>
+<p>ዓላማው የተቸገሩ ወገኖችን በክብር፣ በእንክብካቤና በርህራሄ መደገፍ ነው።</p>
+</div>
 </section>
 
-<section id="support">
-  <h2 class="section-title">የድጋፍ ዘርፎቻችን</h2>
-
-  <div class="cards">
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=700"
-           alt="አረጋውያንና ቤተሰብ">
-      <h3>የአረጋውያን እንክብካቤ</h3>
-      <p>ለአረጋውያን ክብር፣ ፍቅርና ድጋፍ መስጠት።</p>
-    </div>
-
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=700"
-           alt="የሰው ድጋፍ">
-      <h3>የአካል ጉዳተኞች ድጋፍ</h3>
-      <p>የእያንዳንዱን ሰው ክብርና መብት ማክበር።</p>
-    </div>
-
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1576765608866-5b51046452a9?w=700"
-           alt="የእንክብካቤ ድጋፍ">
-      <h3>የተኝተው የሚታገዙ ሰዎች</h3>
-      <p>የዕለት ተዕለት እንክብካቤና ድጋፍ።</p>
-    </div>
-  </div>
+<section id="services">
+<div class="section-title">
+<h2>የድጋፍ አገልግሎቶች</h2>
+<p>በፍቅር እንደግፋለን።</p>
+</div>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=700" alt="Elderly care">
+<div><h3>የአረጋውያን እንክብካቤ</h3><p>አረጋውያን በክብርና በፍቅር እንዲኖሩ መደገፍ።</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1576765608866-5b51046452a9?w=700" alt="Care and support">
+<div><h3>ለአካል ጉዳተኞች</h3><p>እኩል እድል፣ ክብርና የሰው ለሰው ድጋፍ።</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=700" alt="Helping people">
+<div><h3>ለተኝተው ለሚኖሩ ወገኖች</h3><p>የእርዳታና የእንክብካቤ ድጋፍ ማበረታታት።</p></div>
+</div>
+</div>
 </section>
 
-<section class="founder">
-  <img
-    src="https://www.mekedonia.org/assets/legacy-images/home/Biniam_Belete_hd.jpg"
-    alt="ዶክተር ቢኒያም በለጠ">
-
-  <div class="founder-info">
-    <h2>የመቄዶንያ መስራች</h2>
-    <h3>ዶ/ር ቢኒያም በለጠ</h3>
-    <p>
-      “ሰውን ለመርዳት ሰው መሆን በቂ ነው”
-      የሚለው የሰብአዊነት መርህ
-      የመቄዶንያ ዋና መልእክት ነው።
-    </p>
-  </div>
+<section class="founder" id="founder">
+<img src="https://www.mekedonia.org/assets/legacy-images/home/Biniam_Belete_hd.jpg" alt="Biniyam Belete">
+<div>
+<h2 style="color:#98721D">መሥራች - ቢኒያም በለጠ</h2>
+<p>የሰው ለሰው ፍቅርና ርህራሄ በተግባር እንዲገለጥ የሚያበረታታ የሰብአዊነት መርህ።</p>
+</div>
 </section>
 
 <section id="gallery">
-  <h2 class="section-title">የተስፋ ጋለሪ</h2>
-  <div class="gallery">
-    <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=700" alt="የሰብአዊነት ምስል">
-    <img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=700" alt="የሰው ድጋፍ">
-    <img src="https://images.unsplash.com/photo-1576765608866-5b51046452a9?w=700" alt="የእንክብካቤ ምስል">
-  </div>
-  <p style="text-align:center;margin-top:15px">
-    <a href="https://www.mekedonia.org/gallery" class="btn">
-      ኦፊሴላዊ Gallery ይመልከቱ
-    </a>
-  </p>
+<div class="section-title">
+<h2>የፎቶ ማዕከል</h2>
+<p>የሰብአዊነትና የመረዳዳት ምስሎች</p>
+</div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=700" alt="Community">
+<img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=700" alt="Care">
+<img src="https://images.unsplash.com/photo-1576765608866-5b51046452a9?w=700" alt="Support">
+</div>
 </section>
 
-<section class="support">
-  <h2 class="section-title">እርዳታ ማድረግ ይፈልጋሉ?</h2>
-  <p>
-    በጎ ፈቃድ፣ በጊዜ፣ በእውቀትና
-    በሌሎች የድጋፍ መንገዶች
-    ለሰው ልጆች አስተዋጽኦ ማድረግ ይቻላል።
-  </p>
-  <a href="https://www.mekedonia.org/" class="btn">
-    የመቄዶንያ ኦፊሴላዊ Website
-  </a>
-</section>
-
-<section class="contact" id="contact">
-  <h2 class="section-title">አግኙን</h2>
-  <p>የደባርቅ ፕሮጀክት የእውቂያ መረጃ ሲረጋገጥ እዚህ ይጨመራል።</p>
+<section class="help" id="contact">
+<h2>እርዳታዎ ተስፋ ይሆናል!</h2>
+<p>በሰብአዊነት ሥራ ላይ በመሳተፍ የተቸገሩ ወገኖቻችንን እንደግፍ።</p>
+<br>
+<a class="btn" href="https://www.mekedonia.org/" target="_blank">Official Mekedonia Website</a>
 </section>
 
 <footer>
-  <h3>መቄዶንያ - ደባርቅ</h3>
-  <p>ሰው ለመርዳት ሰው መሆን በቂ ነው!</p>
-  <p>© 2026 Student Website Project</p>
+<p>መቄዶንያ - ደባርቅ</p>
+<p>© 2026 Student Website Project</p>
+<p>ይህ የተማሪ ፕሮጀክት ነው፤ የደባርቅ ቅርንጫፍ ይፋዊ ድረ-ገጽ መሆኑን አያመለክትም።</p>
 </footer>
 
 </body>
 </html>
-
