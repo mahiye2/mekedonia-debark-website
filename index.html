@@ -4,543 +4,765 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="መቄዶንያ - ደባርቅ | ሰው ለመርዳት ሰው መሆን በቂ ነው!">
-<title>መቄዶንያ - ደባርቅ</title>
+<meta name="description" content="መቄዶንያ ደባርቅ - ሰው ለመርዳት ሰው መሆን በቂ ነው።">
+<title>መቄዶንያ ደባርቅ | Mekedonia Debark</title>
 
 <style>
-:root{
-  --gold:#D6AE45;
-  --gold-dark:#98721D;
-  --yellow:#FFF0A6;
-  --light:#FFF8D8;
-  --white:#FFFFFF;
-  --burgundy:#800020;
-  --brown:#3F321D;
+:root {
+  --green: #145A32;
+  --dark-green: #0B3822;
+  --burgundy: #800020;
+  --yellow: #E4BD38;
+  --cream: #F7F7EF;
+  --white: #FFFFFF;
+  --text: #242424;
+  --muted: #666666;
+  --shadow: 0 8px 25px rgba(0,0,0,.09);
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:Arial,"Noto Sans Ethiopic",sans-serif;
-  color:var(--brown);
-  background:#fff;
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  font-family: Arial, "Noto Sans Ethiopic", sans-serif;
+  color:var(--text);
   line-height:1.7;
+  background:#fff;
 }
-a{text-decoration:none;color:inherit}
-button{font:inherit;cursor:pointer}
-img{max-width:100%;display:block}
-.container{width:min(1150px,92%);margin:auto}
-header{
-  background:white;
-  position:sticky;top:0;z-index:1000;
-  box-shadow:0 3px 15px #00000012;
-}
-.nav{
-  display:flex;align-items:center;justify-content:space-between;
-  gap:20px;padding:14px 0;
-}
-.logo{font-size:22px;font-weight:900;color:var(--gold-dark)}
-.logo span{color:var(--burgundy)}
-nav{display:flex;gap:17px;align-items:center;flex-wrap:wrap}
-nav a{font-size:14px;font-weight:bold}
-nav a:hover{color:var(--burgundy)}
-.menu-btn{
-  display:none;background:var(--gold);border:0;
-  padding:8px 13px;border-radius:8px;
-}
-.hero{
-  min-height:620px;
-  display:flex;align-items:center;
-  background:
-  linear-gradient(90deg,#21180bcf,#21180b60),
-  url("gallery1.jpg") center/cover no-repeat;
+a { text-decoration:none; color:inherit; }
+img { max-width:100%; display:block; }
+button { font:inherit; cursor:pointer; }
+
+.topbar {
+  background:var(--dark-green);
   color:white;
+  padding:8px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  font-size:13px;
 }
-.hero-content{max-width:750px;padding:90px 0}
-.hero small{color:#ffe08a;font-weight:bold;font-size:17px}
-.hero h1{
-  font-size:clamp(38px,6vw,68px);
-  line-height:1.35;margin:18px 0;
-  text-shadow:0 3px 15px #0008;
+.topbar a { color:var(--yellow); }
+
+.navbar {
+  background:white;
+  min-height:86px;
+  padding:12px 6%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:25px;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  box-shadow:0 3px 15px rgba(0,0,0,.07);
 }
-.hero p{font-size:19px;max-width:650px}
-.buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
-.btn{
-  display:inline-block;padding:13px 25px;border-radius:7px;
-  font-weight:bold;border:2px solid var(--gold);
-  background:var(--gold);color:#2e230f;
-  transition:.25s;
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  min-width:230px;
 }
-.btn:hover{background:var(--burgundy);border-color:var(--burgundy);color:white}
-.btn-outline{background:transparent;color:white;border-color:white}
-.btn-outline:hover{background:var(--burgundy);border-color:var(--burgundy)}
-section{padding:78px 0}
-.section-title{text-align:center;margin-bottom:38px}
-.section-title small{color:var(--gold-dark);font-weight:bold}
-.section-title h2{font-size:34px;margin:8px 0}
-.section-title p{max-width:680px;margin:auto;color:#766b57}
-.about-grid,.founder-grid{
-  display:grid;grid-template-columns:1fr 1fr;
-  gap:40px;align-items:center;
+.brand-symbol {
+  width:52px;
+  height:52px;
+  border:3px solid var(--yellow);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  color:var(--green);
+  font-size:27px;
 }
-.about-image img,.founder-image img{
-  width:100%;height:390px;object-fit:cover;border-radius:16px;
-  box-shadow:0 10px 30px #0002;
+.brand-name {
+  color:var(--burgundy);
+  font-family:Georgia,serif;
+  font-size:27px;
+  font-weight:bold;
+  line-height:1.1;
 }
-.about-text h2,.founder-text h2{font-size:32px;margin-bottom:15px}
-.about-text p,.founder-text p{margin-bottom:14px}
-.soft{background:var(--light)}
-.cards{
-  display:grid;grid-template-columns:repeat(3,1fr);
-  gap:22px;
+.brand small {
+  color:var(--dark-green);
+  font-size:12px;
+  font-weight:bold;
 }
-.card{
-  background:white;border-radius:13px;padding:25px;
-  border:1px solid #ead9a7;box-shadow:0 5px 20px #0000000b;
-  transition:.25s;
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:23px;
+  list-style:none;
+  font-weight:bold;
+  font-size:14px;
 }
-.card:hover{transform:translateY(-6px);border-color:var(--gold)}
-.card .symbol{font-size:35px;color:var(--gold-dark)}
-.card h3{margin:10px 0;color:var(--gold-dark)}
-.mission{
-  display:grid;grid-template-columns:1fr 1fr;gap:22px;
+.nav-links a:hover { color:var(--burgundy); }
+.nav-links .volunteer {
+  background:var(--burgundy);
+  color:white;
+  padding:11px 20px;
+  border-radius:30px;
 }
-.mission .card{background:#fff}
-.gallery-grid{
-  display:grid;grid-template-columns:repeat(4,1fr);gap:15px;
-}
-.gallery-grid img{
-  width:100%;height:220px;object-fit:cover;
-  border-radius:10px;cursor:pointer;transition:.3s;
-}
-.gallery-grid img:hover{transform:scale(1.035);box-shadow:0 8px 22px #0003}
-.founder-image img{object-position:top}
-.founder-text blockquote{
-  border-left:5px solid var(--gold);padding:15px;
-  background:var(--light);font-size:20px;font-weight:bold;
-  margin:20px 0;
-}
-.help-banner{
-  background:linear-gradient(120deg,#D6AE45,#FFF0A6);
-  text-align:center;padding:55px 20px;
-}
-.help-banner h2{font-size:34px;margin-bottom:12px}
-.help-banner p{max-width:650px;margin:0 auto 20px}
-.form-box{
-  max-width:720px;margin:auto;background:white;padding:30px;
-  border-radius:14px;box-shadow:0 5px 25px #00000012;
-}
-.form-box input,.form-box textarea,.form-box select{
-  width:100%;padding:13px;margin:8px 0 17px;
-  border:1px solid #d9cda9;border-radius:7px;
-  font:inherit;background:#fffdf5;
-}
-.form-box label{font-weight:bold}
-.form-box button{width:100%}
-.faq-item{
-  background:white;margin:12px 0;border-radius:9px;
-  border:1px solid #ead9a7;overflow:hidden;
-}
-.faq-question{
-  width:100%;text-align:left;background:white;border:0;
-  padding:17px;font-weight:bold;color:var(--brown);
-}
-.faq-answer{display:none;padding:0 17px 18px;color:#665b48}
-.faq-item.active .faq-answer{display:block}
-.contact-grid{
-  display:grid;grid-template-columns:1fr 1fr;gap:25px;
-}
-.contact-card{padding:25px;background:var(--light);border-radius:12px}
-footer{background:#302617;color:white;padding:45px 0 20px}
-.footer-grid{
-  display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;
-}
-footer h3{color:#f4d477;margin-bottom:13px}
-footer a{display:block;margin:7px 0;color:#fff1c7}
-footer a:hover{color:white;text-decoration:underline}
-.copyright{
-  border-top:1px solid #ffffff35;margin-top:30px;
-  padding-top:18px;text-align:center;font-size:13px;
-}
-#topBtn{
-  position:fixed;right:20px;bottom:20px;z-index:999;
-  background:var(--burgundy);color:white;border:0;
-  border-radius:50%;width:45px;height:45px;font-size:22px;
+.menu-btn {
   display:none;
+  border:0;
+  background:var(--green);
+  color:white;
+  padding:8px 13px;
+  border-radius:7px;
+  font-size:22px;
 }
-#lightbox{
-  display:none;position:fixed;inset:0;background:#000e;
-  z-index:2000;align-items:center;justify-content:center;padding:20px;
+
+.hero {
+  min-height:430px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  background:var(--cream);
+  overflow:hidden;
 }
-#lightbox img{max-height:85vh;max-width:90vw;border-radius:10px}
-#lightbox button{
-  position:absolute;right:25px;top:15px;background:white;
-  border:0;border-radius:50%;width:42px;height:42px;font-size:25px;
+.hero-content {
+  padding:65px 8% 55px 14%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
 }
-#searchBox{
-  display:none;position:absolute;right:4%;top:75px;
-  background:white;padding:15px;box-shadow:0 5px 20px #0002;
-  border-radius:10px;
+.eyebrow {
+  color:var(--green);
+  font-weight:bold;
+  letter-spacing:1px;
+  margin-bottom:12px;
 }
-#searchBox input{padding:10px;border:1px solid #ddd;border-radius:6px}
-.notice{font-size:13px;color:#695c45;margin-top:12px}
-@media(max-width:850px){
-  .menu-btn{display:block}
-  nav{
-    display:none;position:absolute;top:68px;left:0;right:0;
-    background:white;padding:20px;flex-direction:column;
-    align-items:flex-start;box-shadow:0 8px 15px #0002;
+.hero h1 {
+  color:var(--burgundy);
+  font-family:Georgia,serif;
+  font-size:clamp(36px,4vw,58px);
+  line-height:1.15;
+  margin-bottom:12px;
+}
+.hero h2 {
+  color:var(--green);
+  font-size:clamp(20px,2vw,27px);
+  margin-bottom:12px;
+}
+.hero p { max-width:550px; margin-bottom:25px; }
+.hero-buttons { display:flex; gap:12px; flex-wrap:wrap; }
+.btn {
+  display:inline-block;
+  padding:12px 23px;
+  border-radius:30px;
+  font-weight:bold;
+  transition:.25s;
+}
+.btn:hover { transform:translateY(-3px); }
+.btn-red { background:var(--burgundy); color:white; }
+.btn-yellow { background:var(--yellow); color:#211900; }
+
+.hero-photo {
+  min-height:430px;
+  position:relative;
+  background:linear-gradient(90deg,rgba(20,90,50,.12),transparent);
+}
+.hero-photo img {
+  width:100%;
+  height:100%;
+  min-height:430px;
+  object-fit:cover;
+}
+.photo-placeholder {
+  background:linear-gradient(135deg,#dce8d9,#a9c3a9);
+  color:var(--dark-green);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:25px;
+  min-height:220px;
+  font-weight:bold;
+}
+.hero-photo .photo-placeholder {
+  height:100%;
+  min-height:430px;
+  font-size:20px;
+}
+
+.services-strip {
+  padding:25px 6%;
+  background:#f5f5eb;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+}
+.service-mini {
+  background:white;
+  padding:19px 15px;
+  border-radius:12px;
+  display:flex;
+  align-items:center;
+  gap:13px;
+  box-shadow:0 3px 12px rgba(0,0,0,.04);
+}
+.service-mini .symbol {
+  font-size:34px;
+  color:var(--burgundy);
+}
+.service-mini h3 { font-size:15px; color:var(--dark-green); }
+.service-mini p { font-size:12px; color:var(--muted); }
+
+.section {
+  padding:65px 7%;
+}
+.section-heading {
+  text-align:center;
+  margin-bottom:35px;
+}
+.section-heading span {
+  color:var(--green);
+  font-weight:bold;
+  text-transform:uppercase;
+  font-size:12px;
+  letter-spacing:2px;
+}
+.section-heading h2 {
+  color:var(--burgundy);
+  font-family:Georgia,serif;
+  font-size:36px;
+  margin:5px 0;
+}
+.section-heading p { color:var(--muted); }
+
+.about-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:45px;
+  align-items:center;
+}
+.about-image {
+  min-height:330px;
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.about-image img {
+  width:100%;
+  height:100%;
+  min-height:330px;
+  object-fit:cover;
+}
+.about-text h2 {
+  color:var(--green);
+  font-size:30px;
+  margin-bottom:15px;
+}
+.about-text p { margin-bottom:15px; color:#555; }
+
+.programs { background:var(--cream); }
+.program-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+.program-card {
+  background:white;
+  border-radius:14px;
+  padding:27px 20px;
+  box-shadow:var(--shadow);
+  transition:.25s;
+  border-bottom:4px solid var(--yellow);
+}
+.program-card:hover { transform:translateY(-7px); }
+.program-icon {
+  width:58px;
+  height:58px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:#f7e9ed;
+  color:var(--burgundy);
+  font-size:29px;
+  margin-bottom:15px;
+}
+.program-card h3 { color:var(--green); margin-bottom:9px; }
+.program-card p { color:var(--muted); font-size:14px; }
+
+.gallery-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+}
+.gallery-item {
+  height:190px;
+  border-radius:12px;
+  overflow:hidden;
+  background:#e8efe6;
+  position:relative;
+}
+.gallery-item img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:.4s;
+}
+.gallery-item:hover img { transform:scale(1.07); }
+.gallery-item .photo-placeholder {
+  height:100%;
+  min-height:190px;
+  font-size:13px;
+}
+.gallery-note {
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+  margin-top:20px;
+}
+
+.founder {
+  background:var(--cream);
+}
+.founder-grid {
+  display:grid;
+  grid-template-columns:300px 1fr;
+  gap:40px;
+  align-items:center;
+  max-width:900px;
+  margin:auto;
+}
+.founder-photo {
+  border-radius:16px;
+  overflow:hidden;
+  background:#e8efe6;
+  min-height:320px;
+}
+.founder-photo img {
+  width:100%;
+  height:320px;
+  object-fit:cover;
+}
+.founder-photo .photo-placeholder { height:320px; }
+.founder-text h2 { color:var(--burgundy); font-size:29px; }
+.founder-text h3 { color:var(--green); margin-bottom:15px; }
+.founder-text p { color:#555; }
+
+.quote {
+  background:var(--green);
+  color:white;
+  text-align:center;
+  padding:55px 10%;
+}
+.quote h2 {
+  font-family:Georgia,serif;
+  font-size:clamp(24px,3vw,36px);
+  margin-bottom:12px;
+}
+.quote p { color:#f4e9b9; }
+
+.faq-list {
+  max-width:850px;
+  margin:auto;
+}
+.faq-item {
+  border-bottom:1px solid #ddd;
+  padding:16px 5px;
+}
+.faq-question {
+  border:0;
+  background:white;
+  width:100%;
+  text-align:left;
+  display:flex;
+  justify-content:space-between;
+  font-weight:bold;
+  color:var(--green);
+  font-size:16px;
+}
+.faq-answer {
+  display:none;
+  padding:12px 0 3px;
+  color:var(--muted);
+}
+.faq-item.active .faq-answer { display:block; }
+.faq-item.active .faq-question span { transform:rotate(45deg); }
+
+.footer {
+  background:var(--dark-green);
+  color:white;
+  padding:48px 7% 25px;
+}
+.footer-grid {
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr 1.2fr;
+  gap:30px;
+}
+.footer h3 { color:var(--yellow); margin-bottom:15px; }
+.footer p,.footer a { color:#e4e9e3; font-size:14px; }
+.footer a { display:block; margin:7px 0; }
+.footer a:hover { color:var(--yellow); }
+.footer-bottom {
+  border-top:1px solid rgba(255,255,255,.25);
+  margin-top:30px;
+  padding-top:18px;
+  text-align:center;
+  font-size:12px;
+  color:#eee;
+}
+.disclaimer {
+  background:var(--burgundy);
+  padding:12px 7%;
+  text-align:center;
+  color:white;
+  font-size:12px;
+}
+.back-top {
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  width:43px;
+  height:43px;
+  border:0;
+  border-radius:50%;
+  background:var(--burgundy);
+  color:white;
+  font-size:21px;
+  display:none;
+  z-index:900;
+}
+.back-top.show { display:block; }
+
+@media(max-width:1000px) {
+  .nav-links { gap:12px; font-size:12px; }
+  .services-strip,.program-grid { grid-template-columns:repeat(2,1fr); }
+  .gallery-grid { grid-template-columns:repeat(2,1fr); }
+  .footer-grid { grid-template-columns:repeat(2,1fr); }
+}
+@media(max-width:760px) {
+  .topbar { justify-content:center; flex-wrap:wrap; font-size:11px; }
+  .navbar { min-height:70px; }
+  .brand-name { font-size:22px; }
+  .menu-btn { display:block; }
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    background:white;
+    padding:20px 7%;
+    box-shadow:var(--shadow);
+    flex-direction:column;
+    align-items:stretch;
   }
-  nav.open{display:flex}
-  .about-grid,.founder-grid,.contact-grid{grid-template-columns:1fr}
-  .cards{grid-template-columns:repeat(2,1fr)}
-  .gallery-grid{grid-template-columns:repeat(2,1fr)}
-  .footer-grid{grid-template-columns:1fr 1fr}
+  .nav-links.open { display:flex; }
+  .nav-links a { display:block; padding:8px; }
+  .hero { grid-template-columns:1fr; }
+  .hero-content { padding:45px 8%; }
+  .hero-photo,.hero-photo img { min-height:280px; }
+  .about-grid,.founder-grid { grid-template-columns:1fr; }
+  .founder-grid { text-align:center; }
+  .founder-photo { max-width:320px; width:100%; margin:auto; }
+  .section { padding:48px 6%; }
 }
-@media(max-width:520px){
-  .hero{min-height:560px}
-  .hero-content{padding:65px 0}
-  .hero p{font-size:16px}
-  .cards,.mission,.footer-grid{grid-template-columns:1fr}
-  .gallery-grid img{height:165px}
-  section{padding:55px 0}
-  .section-title h2{font-size:27px}
+@media(max-width:480px) {
+  .services-strip,.program-grid,.gallery-grid,.footer-grid {
+    grid-template-columns:1fr;
+  }
+  .gallery-item { height:220px; }
+  .section-heading h2 { font-size:29px; }
+  .service-mini { padding:15px; }
 }
 </style>
 </head>
 
 <body>
 
-<header>
- <div class="container nav">
-  <a class="logo" href="#home">መቄዶንያ <span>- ደባርቅ</span></a>
-  <button class="menu-btn" onclick="toggleMenu()">☰ Menu</button>
-  <nav id="navigation">
-   <a href="#home">Home</a>
-   <a href="#about">About</a>
-   <a href="#mission">Mission</a>
-   <a href="#services">Services</a>
-   <a href="#gallery">Gallery</a>
-   <a href="#founder">Founder</a>
-   <a href="#volunteer">Volunteer</a>
-   <a href="#contact">Contact</a>
-   <a href="#faq">FAQ</a>
-   <a href="javascript:void(0)" onclick="toggleSearch()">🔍 Search</a>
-  </nav>
- </div>
- <div id="searchBox">
-  <input id="searchInput" placeholder="Search this website..." oninput="searchPage()">
- </div>
-</header>
-
-<!-- HOME -->
-<section class="hero" id="home">
- <div class="container hero-content">
-  <small>WELCOME TO MEKEDONIA - DEBARK</small>
-  <h1>ሰው ለመርዳት ሰው መሆን በቂ ነው!</h1>
-  <p>
-   ለሰው ልጅ ክብር፣ ለተቸገሩ ሰዎች እንክብካቤ
-   እና ለሁሉም የተሻለ ሕይወት በርህራሄ እንቆማለን።
-  </p>
-  <div class="buttons">
-   <a class="btn" href="#about">ስለ እኛ ይወቁ</a>
-   <a class="btn btn-outline" href="#volunteer">ከእኛ ጋር ይሳተፉ</a>
-  </div>
- </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about">
- <div class="container about-grid">
-  <div class="about-image">
-   <img src="gallery2.jpg" alt="የመቄዶንያ የእርዳታ ሥራ">
-  </div>
-  <div class="about-text">
-   <small>ABOUT US | ስለ እኛ</small>
-   <h2>ርህራሄ በተግባር</h2>
-   <p>
-    መቄዶንያ በሰው ልጅ ክብር እና በርህራሄ
-    የሚያተኩር የሰብአዊ እርዳታ ድርጅት ነው።
-   </p>
-   <p>
-    ይህ ድረ-ገጽ ስለ መቄዶንያ የሚያስተዋውቅ
-    የተማሪ ፕሮጀክት ነው። የደባርቅ ቅርንጫፍ
-    ይፋዊ ድረ-ገጽ መሆኑን አይወክልም።
-   </p>
-   <a class="btn" href="#services">አገልግሎቶቻችንን ይመልከቱ</a>
-  </div>
- </div>
-</section>
-
-<!-- MISSION AND VISION -->
-<section class="soft" id="mission">
- <div class="container">
-  <div class="section-title">
-   <small>OUR PURPOSE</small>
-   <h2>ተልዕኮአችን እና ራዕያችን</h2>
-   <p>ሰውን በክብር መመልከት እና ማህበረሰብን በርህራሄ ማገዝ።</p>
-  </div>
-  <div class="mission">
-   <div class="card">
-    <div class="symbol">❤</div>
-    <h3>ተልዕኮ | Mission</h3>
-    <p>በችግር ውስጥ ያሉ ሰዎችን በእንክብካቤ፣
-    በክብር እና በሰብአዊነት መደገፍ።</p>
-   </div>
-   <div class="card">
-    <div class="symbol">✦</div>
-    <h3>ራዕይ | Vision</h3>
-    <p>ማንኛውም ሰው በክብር፣ በደህንነት
-    እና በፍቅር የሚኖርበት ማህበረሰብ።</p>
-   </div>
-  </div>
- </div>
-</section>
-
-<!-- SERVICES -->
-<section id="services">
- <div class="container">
-  <div class="section-title">
-   <small>WHAT WE DO</small>
-   <h2>የእርዳታ መስኮቻችን</h2>
-   <p>ለተለያዩ የማህበረሰብ ፍላጎቶች የሚደረጉ የእንክብካቤ አገልግሎቶች።</p>
-  </div>
-  <div class="cards">
-   <div class="card"><div class="symbol">👵</div>
-    <h3>የአረጋውያን እንክብካቤ</h3>
-    <p>ለአረጋውያን ክብር፣ ድጋፍ እና እንክብካቤ።</p>
-   </div>
-   <div class="card"><div class="symbol">♿</div>
-    <h3>የአካል ጉዳተኞች ድጋፍ</h3>
-    <p>ተሳትፎን እና እኩል እድልን የሚያበረታታ ድጋፍ።</p>
-   </div>
-   <div class="card"><div class="symbol">🏥</div>
-    <h3>የጤና እንክብካቤ</h3>
-    <p>ለሚያስፈልጋቸው ሰዎች የጤና እና ዕለታዊ እገዛ።</p>
-   </div>
-   <div class="card"><div class="symbol">🏠</div>
-    <h3>መጠለያ</h3>
-    <p>ደህንነት እና እንክብካቤ የሚያስፈልጋቸውን ሰዎች መደገፍ።</p>
-   </div>
-   <div class="card"><div class="symbol">🍲</div>
-    <h3>ምግብ እና ልብስ</h3>
-    <p>መሠረታዊ ፍላጎቶችን በሰብአዊነት መደገፍ።</p>
-   </div>
-   <div class="card"><div class="symbol">🤝</div>
-    <h3>የማህበረሰብ ድጋፍ</h3>
-    <p>በጎ ፈቃደኝነትን እና የማህበረሰብ ትብብርን ማበረታታት።</p>
-   </div>
-  </div>
- </div>
-</section>
-
-<!-- GALLERY -->
-<section class="soft" id="gallery">
- <div class="container">
-  <div class="section-title">
-   <small>OUR GALLERY</small>
-   <h2>የተስፋ እና የርህራሄ ጊዜያት</h2>
-   <p>በምስሎች የሚታዩ የእንክብካቤ እና የሰብአዊነት ትዕይንቶች።</p>
-  </div>
-  <div class="gallery-grid">
-   <img src="gallery1.jpg" alt="Gallery photo 1" onclick="openPhoto(this.src)">
-   <img src="gallery2.jpg" alt="Gallery photo 2" onclick="openPhoto(this.src)">
-   <img src="gallery3.jpg" alt="Gallery photo 3" onclick="openPhoto(this.src)">
-   <img src="gallery4.jpg" alt="Gallery photo 4" onclick="openPhoto(this.src)">
-   <img src="gallery5.jpg" alt="Gallery photo 5" onclick="openPhoto(this.src)">
-   <img src="gallery6.jpg" alt="Gallery photo 6" onclick="openPhoto(this.src)">
-   <img src="gallery7.jpg" alt="Gallery photo 7" onclick="openPhoto(this.src)">
-   <img src="gallery8.jpg" alt="Gallery photo 8" onclick="openPhoto(this.src)">
-  </div>
- </div>
-</section>
-
-<!-- FOUNDER -->
-<section id="founder">
- <div class="container founder-grid">
-  <div class="founder-image">
-   <img src="biniyam-belete.jpg" alt="ዶ/ር ቢኒያም በለጠ">
-  </div>
-  <div class="founder-text">
-   <small>FOUNDER & LEADER</small>
-   <h2>ዶ/ር ቢኒያም በለጠ</h2>
-   <p>የመቄዶንያ መስራች እና መሪ።</p>
-   <blockquote>“ሰው ለመርዳት ሰው መሆን በቂ ነው!”</blockquote>
-   <p>ይህ መልዕክት የሰው ልጅን በሰብአዊነት
-   እና በክብር ለመርዳት የሚያበረታታ ነው።</p>
-  </div>
- </div>
-</section>
-
-<!-- HELP -->
-<section class="help-banner">
- <div class="container">
-  <h2>እርዳታ በእያንዳንዳችን ይጀምራል!</h2>
-  <p>ጊዜህን፣ እውቀትህን ወይም ችሎታህን በመጠቀም
-  ለሌሎች የተሻለ ሕይወት ለመፍጠር ተሳተፍ።</p>
-  <a href="#volunteer" class="btn">በጎ ፈቃደኛ ለመሆን</a>
- </div>
-</section>
-
-<!-- VOLUNTEER -->
-<section id="volunteer">
- <div class="container">
-  <div class="section-title">
-   <small>JOIN US</small>
-   <h2>በጎ ፈቃደኛ ይሁኑ</h2>
-   <p>ለማህበረሰብ መልካም ነገር ለማድረግ በእውቀትዎ እና በጊዜዎ ይሳተፉ።</p>
-  </div>
-  <form class="form-box" onsubmit="demoForm(event)">
-   <label>ሙሉ ስም</label>
-   <input type="text" required placeholder="ስምዎን ያስገቡ">
-   <label>ኢሜይል</label>
-   <input type="email" required placeholder="example@email.com">
-   <label>የሚፈልጉት የተሳትፎ መስክ</label>
-   <select required>
-    <option value="">ይምረጡ</option>
-    <option>በጎ ፈቃደኝነት</option>
-    <option>የቴክኖሎጂ ድጋፍ</option>
-    <option>የማህበረሰብ እገዛ</option>
-    <option>ሌላ</option>
-   </select>
-   <label>መልዕክት</label>
-   <textarea rows="4" placeholder="ማስታወሻዎን ይጻፉ"></textarea>
-   <button class="btn" type="submit">መረጃውን አስገባ</button>
-   <p class="notice">ይህ የDemo Form ነው፤ ገና ወደ ኢሜይል አይልክም።</p>
-  </form>
- </div>
-</section>
-
-<!-- CONTACT -->
-<section class="soft" id="contact">
- <div class="container">
-  <div class="section-title">
-   <small>CONTACT</small>
-   <h2>ያግኙን</h2>
-   <p>ሀሳብ፣ ጥያቄ ወይም አስተያየት ካለዎት ያጋሩን።</p>
-  </div>
-  <div class="contact-grid">
-   <div class="contact-card">
-    <h3>መልዕክት ይተዉ</h3>
-    <p>ይህ ድረ-ገጽ የተማሪ ፕሮጀክት ስለሆነ
-    የተረጋገጠ የደባርቅ ቢሮ ስልክ ወይም አድራሻ እዚህ አልተጨመረም።</p>
-   </div>
-   <form class="form-box" onsubmit="demoForm(event)">
-    <label>ስም</label>
-    <input required placeholder="ስምዎ">
-    <label>ኢሜይል</label>
-    <input type="email" required placeholder="ኢሜይልዎ">
-    <label>መልዕክት</label>
-    <textarea rows="4" required placeholder="መልዕክብዎን ይጻፉ"></textarea>
-    <button class="btn" type="submit">ላክ</button>
-    <p class="notice">የማሳያ ቅጽ ነው፤ የመልዕክት ማስተላለፊያ አልተገናኘም።</p>
-   </form>
-  </div>
- </div>
-</section>
-
-<!-- FAQ -->
-<section id="faq">
- <div class="container">
-  <div class="section-title">
-   <small>FAQ</small>
-   <h2>ተደጋጋሚ ጥያቄዎች</h2>
-  </div>
-  <div class="faq-item">
-   <button class="faq-question" onclick="toggleFaq(this)">መቄዶንያ ምንድን ነው? ＋</button>
-   <div class="faq-answer">መቄዶንያ ለተቸገሩ ሰዎች የሰብአዊ ድጋፍ እና እንክብካቤ የሚያደርግ ድርጅት ነው።</div>
-  </div>
-  <div class="faq-item">
-   <button class="faq-question" onclick="toggleFaq(this)">በጎ ፈቃደኛ መሆን እችላለሁ? ＋</button>
-   <div class="faq-answer">የበጎ ፈቃደኝነት ፍላጎትዎን በተገቢው የድርጅቱ ይፋዊ የመገናኛ መንገድ ማሳወቅ ይችላሉ።</div>
-  </div>
-  <div class="faq-item">
-   <button class="faq-question" onclick="toggleFaq(this)">ይህ ይፋዊ የደባርቅ ቅርንጫፍ ድረ-ገጽ ነው? ＋</button>
-   <div class="faq-answer">አይደለም። ይህ ለትምህርት የተሰራ የተማሪ ፕሮጀክት ነው።</div>
-  </div>
-  <div class="faq-item">
-   <button class="faq-question" onclick="toggleFaq(this)">ድረ-ገጹ ላይ መረጃ ማስገባት እችላለሁ? ＋</button>
-   <div class="faq-answer">የማሳያ ቅጾቹ አሁን መረጃን አያስቀምጡም። Backend ከተገናኘ በኋላ ሊሰሩ ይችላሉ።</div>
-  </div>
- </div>
-</section>
-
-<footer>
- <div class="container">
-  <div class="footer-grid">
-   <div>
-    <h3>መቄዶንያ - ደባርቅ</h3>
-    <p>ሰው ለመርዳት ሰው መሆን በቂ ነው!</p>
-    <p>ርህራሄ፣ ክብር እና ሰብአዊነት።</p>
-   </div>
-   <div>
-    <h3>Quick Links</h3>
-    <a href="#about">ስለ እኛ</a>
-    <a href="#services">አገልግሎቶች</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#volunteer">Volunteer</a>
-   </div>
-   <div>
-    <h3>Explore</h3>
-    <a href="#mission">Mission & Vision</a>
-    <a href="#founder">Founder</a>
-    <a href="#contact">Contact</a>
-    <a href="#faq">FAQ</a>
-   </div>
-  </div>
-  <div class="copyright">
-   © 2026 መቄዶንያ - ደባርቅ | Student Website Project.
-   ይህ የተማሪ ፕሮጀክት ነው፤ ይፋዊ የደባርቅ ቅርንጫፍ ድረ-ገጽ አይደለም።
-  </div>
- </div>
-</footer>
-
-<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
-
-<div id="lightbox" onclick="closePhoto()">
- <button onclick="closePhoto()">×</button>
- <img id="lightboxImage" src="" alt="Gallery full image">
+<div class="topbar">
+  <span>🌿 ሰው ለመርዳት ሰው መሆን በቂ ነው!</span>
+  <a href="https://www.mekedonia.org/" target="_blank">Official Website ↗</a>
 </div>
 
+<header class="navbar">
+  <a class="brand" href="#home">
+    <div class="brand-symbol">♡</div>
+    <div>
+      <div class="brand-name">መቄዶንያ</div>
+      <small>MEKEDONIA DEBARK</small>
+    </div>
+  </a>
+
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#programs">Programs</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#founder">Founder</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a class="volunteer" href="https://www.mekedonia.org/" target="_blank">Get Involved</a></li>
+  </ul>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">HUMANITY • DIGNITY • SOLIDARITY</div>
+    <h1>መቄዶንያ ደባርቅ</h1>
+    <h2>Together for a Compassionate Society</h2>
+    <p>
+      ለአረጋውያን፣ ለአካል ጉዳተኞችና
+      ድጋፍ ለሚያስፈልጋቸው ሰዎች
+      እንክብካቤ፣ ተስፋና ክብር።
+    </p>
+    <div class="hero-buttons">
+      <a href="#about" class="btn btn-red">Learn More →</a>
+      <a href="#programs" class="btn btn-yellow">Our Services ♥</a>
+    </div>
+  </div>
+
+  <div class="hero-photo">
+    <div class="photo-placeholder">
+      የመቄዶንያ እውነተኛ የእንክብካቤ ፎቶ<br>
+      እዚህ ይገባል
+    </div>
+  </div>
+</section>
+
+<section class="services-strip">
+  <div class="service-mini">
+    <div class="symbol">♡</div>
+    <div><h3>Care for the Elderly</h3><p>Dignity in aging</p></div>
+  </div>
+  <div class="service-mini">
+    <div class="symbol">♿</div>
+    <div><h3>Disability Support</h3><p>Inclusion for all</p></div>
+  </div>
+  <div class="service-mini">
+    <div class="symbol">♧</div>
+    <div><h3>Community Support</h3><p>A stronger society</p></div>
+  </div>
+  <div class="service-mini">
+    <div class="symbol">♡</div>
+    <div><h3>Humanitarian Aid</h3><p>Hope for tomorrow</p></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="section-heading">
+    <span>Who We Are</span>
+    <h2>About Mekedonia</h2>
+    <p>Compassion, care and respect for every human being.</p>
+  </div>
+  <div class="about-grid">
+    <div class="about-image">
+      <div class="photo-placeholder">
+        የመቄዶንያ እውነተኛ የእንክብካቤ ፎቶ
+      </div>
+    </div>
+    <div class="about-text">
+      <h2>Humanity for a Better Life</h2>
+      <p>
+        መቄዶንያ በሰው ልጅ ክብር፣ በእንክብካቤና
+        በመረዳዳት መርህ ላይ የተመሠረተ የሰብዓዊ
+        ድጋፍ ሥራ የሚያከናውን ድርጅት ነው።
+      </p>
+      <p>
+        ይህ ድረ-ገጽ የተማሪ ፕሮጀክት ሲሆን
+        የደባርቅ ቅርንጫፍ ይፋዊ መረጃ እስኪረጋገጥ
+        ድረስ የተለየ የቅርንጫፍ መረጃ አያቀርብም።
+      </p>
+      <a class="btn btn-red" href="https://www.mekedonia.org/about?lang=en" target="_blank">
+        Official About Page ↗
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section programs" id="programs">
+  <div class="section-heading">
+    <span>What We Do</span>
+    <h2>Our Programs</h2>
+    <p>Supporting people and strengthening communities.</p>
+  </div>
+  <div class="program-grid">
+    <article class="program-card">
+      <div class="program-icon">♡</div>
+      <h3>Elderly Care</h3>
+      <p>Respect, companionship and support for older people.</p>
+    </article>
+    <article class="program-card">
+      <div class="program-icon">♿</div>
+      <h3>Disability Support</h3>
+      <p>Promoting dignity, accessibility and inclusion.</p>
+    </article>
+    <article class="program-card">
+      <div class="program-icon">✚</div>
+      <h3>Bedridden Care</h3>
+      <p>Care and assistance for people who need daily support.</p>
+    </article>
+    <article class="program-card">
+      <div class="program-icon">♡</div>
+      <h3>Community Support</h3>
+      <p>Encouraging compassion and support for vulnerable people.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="section-heading">
+    <span>Moments of Humanity</span>
+    <h2>Our Gallery</h2>
+    <p>Real photographs will be added after they are verified.</p>
+  </div>
+
+  <div class="gallery-grid">
+    <div class="gallery-item"><div class="photo-placeholder">Elderly Care Photo 1</div></div>
+    <div class="gallery-item"><div class="photo-placeholder">Disability Support Photo</div></div>
+    <div class="gallery-item"><div class="photo-placeholder">Community Photo</div></div>
+    <div class="gallery-item"><div class="photo-placeholder">Care and Support Photo</div></div>
+    <div class="gallery-item"><div class="photo-placeholder">Elderly Care Photo 2</div></div>
+    <div class="gallery-item"><div class="photo-placeholder">Volunteers Photo</div></div>
+    <div class="gallery-item"><div class="photo-placeholder">Mekedonia Building Photo</div></div>
+    <div class="gallery-item"><div class="photo-placeholder">Community Activities Photo</div></div>
+  </div>
+
+  <p class="gallery-note">
+    ፎቶዎቹ ከመቄዶንያ ይፋዊ ጋለሪ ተረጋግጠው ከተገኙ በኋላ ይጨመራሉ።
+  </p>
+  <div style="text-align:center;margin-top:25px">
+    <a class="btn btn-red" href="https://www.mekedonia.org/gallery" target="_blank">
+      View Official Gallery →
+    </a>
+  </div>
+</section>
+
+<section class="section founder" id="founder">
+  <div class="section-heading">
+    <span>Leadership</span>
+    <h2>Our Founder</h2>
+  </div>
+  <div class="founder-grid">
+    <div class="founder-photo">
+      <img src="biniyam-belete.jpg"
+           alt="Ato Biniam Belete"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="photo-placeholder" style="display:none">
+        የአቶ ቢኒያም በለጠ ፎቶ
+      </div>
+    </div>
+    <div class="founder-text">
+      <h2>አቶ ቢኒያም በለጠ</h2>
+      <h3>Founder of Mekedonia</h3>
+      <p>
+        የመቄዶንያ መስራች ስለሆኑት አቶ ቢኒያም
+        በለጠ ይፋዊ መረጃ በድርጅቱ ድረ-ገጽ
+        ላይ ማንበብ ይችላሉ።
+      </p>
+      <a class="btn btn-red" href="https://www.mekedonia.org/about?lang=en" target="_blank">
+        Read More →
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <h2>“ሰው ለመርዳት ሰው መሆን በቂ ነው!”</h2>
+  <p>Humanity • Dignity • Solidarity</p>
+</section>
+
+<section class="section" id="faq">
+  <div class="section-heading">
+    <span>Need to Know</span>
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-question">What is Mekedonia? <span>＋</span></button>
+      <div class="faq-answer">
+        Mekedonia is an organization providing humanitarian care and support.
+        Visit its official website for verified information.
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Where can I see real photographs? <span>＋</span></button>
+      <div class="faq-answer">
+        Visit the official Mekedonia gallery using the Gallery link on this page.
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Is this the official Debark branch website? <span>＋</span></button>
+      <div class="faq-answer">
+        No. This is a student project and is not an official Mekedonia Debark branch website.
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <div class="brand-name" style="color:white">መቄዶንያ</div>
+      <p style="margin-top:12px">Humanity • Dignity • Solidarity</p>
+      <p style="margin-top:12px">
+        A student website project inspired by humanitarian service.
+      </p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#gallery">Gallery</a>
+    </div>
+    <div>
+      <h3>Our Services</h3>
+      <a href="#programs">Elderly Care</a>
+      <a href="#programs">Disability Support</a>
+      <a href="#programs">Bedridden Care</a>
+      <a href="#programs">Community Support</a>
+    </div>
+    <div>
+      <h3>Official Website</h3>
+      <p>For verified contact information and updates, use the official website.</p>
+      <a href="https://www.mekedonia.org/" target="_blank">mekedonia.org ↗</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 Mekedonia Debark Student Project. All rights reserved.
+  </div>
+</footer>
+
+<div class="disclaimer">
+  ይህ የተማሪ ፕሮጀክት ነው፤ ይፋዊ የደባርቅ ቅርንጫፍ ድረ-ገጽ አይደለም።
+</div>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
 <script>
-function toggleMenu(){
- document.getElementById("navigation").classList.toggle("open");
-}
-document.querySelectorAll("#navigation a").forEach(link=>{
- link.addEventListener("click",()=>{
-  document.getElementById("navigation").classList.remove("open");
- });
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("open");
 });
-function toggleSearch(){
- const box=document.getElementById("searchBox");
- box.style.display=box.style.display==="block"?"none":"block";
-}
-function searchPage(){
- const query=document.getElementById("searchInput").value.toLowerCase();
- document.querySelectorAll("section").forEach(section=>{
-  section.style.outline="";
-  if(query && section.innerText.toLowerCase().includes(query)){
-   section.style.outline="3px solid #D6AE45";
-  }
- });
-}
-function openPhoto(src){
- document.getElementById("lightboxImage").src=src;
- document.getElementById("lightbox").style.display="flex";
-}
-function closePhoto(){
- document.getElementById("lightbox").style.display="none";
-}
-function toggleFaq(button){
- button.parentElement.classList.toggle("active");
-}
-function demoForm(event){
- event.preventDefault();
- alert("አመሰግናለሁ! ይህ የማሳያ ቅጽ ነው፤ መረጃው አልተላከም።");
-}
-window.addEventListener("scroll",()=>{
- document.getElementById("topBtn").style.display=
- window.scrollY>350?"block":"none";
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+  });
+});
+
+document.querySelectorAll(".faq-question").forEach(button => {
+  button.addEventListener("click", () => {
+    button.parentElement.classList.toggle("active");
+  });
+});
+
+const backTop = document.getElementById("backTop");
+
+window.addEventListener("scroll", () => {
+  backTop.classList.toggle("show", window.scrollY > 350);
+});
+
+backTop.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
 });
 </script>
+
 </body>
 </html>
